@@ -2,7 +2,9 @@
 Currently we do not provide the project as API. However you can directly use the source if you plan to use our algorithms.
 * Take a look into the **demo-package** for more hints on how to use the algorithms.
 
-![TreeFloodDemo]( http://i.imgur.com/0004XWH.jpg)
+![TreeFloodDemoGui]( http://i.imgur.com/4KwxEkf.jpg)
+
+![TreeFloodDemoConsole]( http://i.imgur.com/0004XWH.jpg)
 
 # Algorithms
 The project currently contains the following algorithms
